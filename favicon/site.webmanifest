@@ -1,0 +1,23 @@
+{
+  "name": "Woom Marketing",
+  "short_name": "Woom Marketing",
+  "description": "Digital marketing, SEO, paid advertising, and custom web development by Woom Marketing.",
+  "start_url": "../index.html",
+  "display": "standalone",
+  "theme_color": "#0b2b23",
+  "background_color": "#f7f7f2",
+  "icons": [
+    {
+      "src": "favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

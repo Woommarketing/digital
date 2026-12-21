@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Web Development, Shopify & WordPress | Woom Marketing</title>
+  <meta name="description"
+    content="Explore custom websites, React and Next.js applications, Shopify stores and WordPress development with Woom Marketing. Responsive builds shaped around your requirements.">
+  <meta name="theme-color" content="#0b2b23">
+  <meta name="msapplication-TileColor" content="#0b2b23">
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+  <link rel="icon" href="favicon/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div id="site-header" data-page="code" data-cta-href="#dev-consultation-top" data-cta-label="Scope your build"
+    data-extra-href="#dev-packages" data-extra-label="Pricing" data-faq-href="#code-faq"></div>
+  <main id="main-content">
+
+    <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+    <header class="page-hero-banner">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="breadcrumb-trail"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Web
+              development</span></div>
+          <div class="section-badge section-badge-gold"><i class="fas fa-code"></i> Design, engineering & usability in
+            sync</div>
+          <h1>Custom web development for <span class="text-royal">faster, clearer digital experiences.</span></h1>
+          <p class="hero-subtitle">We plan and build responsive websites, online stores and web applications around your
+            content, customer journey and operational needs. From custom React and Next.js builds to Shopify and
+            WordPress, every recommendation starts with the problem you need to solve.</p>
+          <div class="hero-ctas">
+            <a href="#dev-consultation-top" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Discuss
+              your project</a>
+            <a href="#custom-web" class="btn btn-outline-royal btn-lg"><i class="fas fa-layer-group"></i> Explore
+              development services</a>
+          </div>
+          <p class="page-hero-microcopy">UX/UI · Next.js · Shopify · WordPress · Integrations</p>
+        </div>
+        <div class="page-hero-visual reveal">
+          <div class="page-hero-image"><img src="assets/images/photo-1555066931-4365d14bab8c-1000.webp"
+              alt="Modern web application code on a developer workstation" fetchpriority="high"></div>
+          <div class="page-hero-index" aria-hidden="true">03 / DEV</div>
+          <div class="page-hero-note"><span>Our development approach</span><strong>Clear requirements. Thoughtful
+              implementation.</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============================================================
+       TOP TECHNICAL CONSULTATION / PROJECT SCOPE FORM
+       ============================================================ -->
+    <section id="dev-consultation-top" class="form-section-wrapper">
+      <div class="container">
+        <div class="consultation-form-card">
+          <div class="form-header-box">
+            <div class="section-badge section-badge-gold">
+              <i class="fas fa-file-code"></i> Project Discovery & Estimation
+            </div>
+            <h2>Tell Us What You Want to <span class="text-royal">Build or Improve</span></h2>
+            <p>
+              Share your requirements, current website and must-have features. We will review the information, ask any
+              important questions and recommend a suitable scope, technology approach and next step. Final pricing and
+              timelines depend on the agreed requirements.
+            </p>
+          </div>
+
+          <form id="growthForm" class="growth-lead-form">
+            <input type="text" name="bot_trap" style="display:none;" tabindex="-1" autocomplete="off">
+            <div class="form-fields-grid">
+              <div class="form-field-group">
+                <label><i class="fas fa-user text-royal"></i> Contact Name *</label>
+                <input type="text" name="fullName" placeholder="e.g. Rohan Verma" required>
+              </div>
+              <div class="form-field-group">
+                <label><i class="fas fa-envelope text-royal"></i> Work Email Address *</label>
+                <input type="email" name="email" placeholder="rohan@techbrand.com" required>
+              </div>
+              <div class="form-field-group full-width">
+                <label><i class="fab fa-whatsapp text-royal"></i> WhatsApp / Mobile Number (With Country Code) *</label>
+                <div class="phone-input-split">
+                  <select name="countryCode" required>
+                    <option value="+91" selected>🇮🇳 India (+91)</option>
+                    <option value="+1">🇺🇸 USA (+1)</option>
+                    <option value="+44">🇬🇧 UK (+44)</option>
+                    <option value="+971">🇦🇪 UAE (+971)</option>
+                    <option value="+61">🇦🇺 Australia (+61)</option>
+                    <option value="+65">🇸🇬 Singapore (+65)</option>
+                    <option value="+1-CA">🇨🇦 Canada (+1)</option>
+                    <option value="+49">🇩🇪 Germany (+49)</option>
+                  </select>
+                  <input type="tel" name="phone" placeholder="98765 43210" required>
+                </div>
+              </div>
+              <div class="form-field-group full-width">
+                <label><i class="fas fa-code-fork text-royal"></i> Project Details & Technical Requirements *</label>
+                <textarea name="details"
+                  placeholder="Describe your web project: What are you building? (e.g. Custom SaaS web app in Next.js, high-speed Shopify Plus store, corporate WordPress site, custom REST/GraphQL API integration). What are your target launch timelines and key feature requirements?"
+                  required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <i class="fas fa-paper-plane"></i> Submit Technical Scope Request
+            </button>
+
+            <div class="form-security-note">
+              <i class="fas fa-shield-halved"></i> All fields are required. Submitting this form sends your enquiry
+              directly to our team. Share sensitive technical documents only through an agreed secure channel.
+            </div>
+          </form>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 1: CUSTOM WEB DEVELOPMENT (NEXT.JS & REACT)
+       ============================================================ -->
+    <section class="section" id="custom-web">
+      <div class="container">
+        <div class="two-col-showcase">
+          <div class="showcase-media reveal">
+            <div class="showcase-img-frame">
+              <img src="assets/images/photo-1555066931-4365d14bab8c-1000.webp"
+                alt="Full stack custom code written in React Next.js and TypeScript on dual monitors">
+            </div>
+            <div class="showcase-floating-card">
+              <div class="head"><i class="fab fa-react text-royal"></i><span>Purpose-Built Architecture</span></div>
+              <div class="sub">Frontend, backend and integration choices based on your requirements, with performance
+                targets confirmed after technical review.</div>
+            </div>
+          </div>
+
+          <div class="showcase-text reveal">
+            <div class="section-badge">SERVICE 01: CUSTOM DEVELOPMENT</div>
+            <h2>Custom Web Applications with React, Next.js & Modern Backend Tools</h2>
+            <p>When a standard website cannot support your workflows, customer experience or product idea, a custom
+              build gives you more control. We plan the interface, data, integrations and administration around the
+              functionality you actually need.</p>
+            <p>The technology is selected after discovery, with maintainability, security, performance and future
+              updates considered from the start:</p>
+            <div class="benefit-checklist">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content">
+                  <strong>Modern Frontend Architecture</strong>
+                  <span>Reusable components, responsive layouts and appropriate rendering strategies using tools such as
+                    React, Next.js and TypeScript.</span>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content">
+                  <strong>Backend & API Functionality</strong>
+                  <span>Application logic, authentication, forms, dashboards and REST or GraphQL integrations scoped
+                    around your operational requirements.</span>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content">
+                  <strong>Database & Integration Planning</strong>
+                  <span>Clear data models, migration planning and connections to the services your team uses, with
+                    documentation for future maintenance.</span>
+                </div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content">
+                  <strong>Security-Conscious Development</strong>
+                  <span>Input validation, access controls, dependency review and deployment checks based on the risks
+                    and requirements of your application.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 2: SHOPIFY & E-COMMERCE ARCHITECTURE
+       ============================================================ -->
+    <section class="section section-cream" id="cms-ecommerce">
+      <div class="container">
+        <div class="two-col-showcase reverse">
+          <div class="showcase-media reveal">
+            <div class="showcase-img-frame">
+              <img src="assets/images/photo-1556742049-0a67c5574f73-1000.webp"
+                alt="Shopify Plus custom checkout development and e-commerce cart optimization">
+            </div>
+            <div class="showcase-floating-card">
+              <div class="head"><i class="fab fa-shopify text-royal"></i><span>Storefronts Planned Around Your
+                  Catalog</span></div>
+              <div class="sub">Product discovery, theme flexibility, integrations and launch requirements scoped to your
+                operations.</div>
+            </div>
+          </div>
+
+          <div class="showcase-text reveal">
+            <div class="section-badge">SERVICE 02: E-COMMERCE</div>
+            <h2>Shopify & E-Commerce Storefront Design and Development</h2>
+            <p>Your store should make products easy to discover, understand and purchase. We plan storefronts around
+              clear navigation, useful product information, mobile usability and the integrations your operations
+              require.</p>
+            <p>Depending on your catalog and workflows, your e-commerce scope can include:</p>
+            <div class="benefit-checklist">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Custom Shopify Theme Sections</strong><span>Reusable,
+                    brand-aligned sections and templates that give your team flexible control without unnecessary
+                    frontend weight.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Product, Cart & Checkout Improvements</strong><span>Clear
+                    product options, bundles, shipping information and approved extensibility features designed to
+                    reduce avoidable friction.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Inventory & Business Integrations</strong><span>Scoped
+                    connections with supported ERP, inventory, logistics, CRM and accounting tools, including error
+                    handling and documentation.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Standard or Headless Architecture</strong><span>A practical
+                    comparison of Shopify 2.0, Hydrogen and other frontend options based on your needs, budget and
+                    maintenance capacity.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 3: WORDPRESS & WOOCOMMERCE EXCELLENCE
+       ============================================================ -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col-showcase">
+          <div class="showcase-media reveal">
+            <div class="showcase-img-frame">
+              <img src="assets/images/photo-1507238691740-187a5b1d37b8-1000.webp"
+                alt="WordPress custom Gutenberg block development and WooCommerce checkout speed optimization">
+            </div>
+            <div class="showcase-floating-card">
+              <div class="head"><i class="fab fa-wordpress text-royal"></i><span>Manageable Content Workflows</span>
+              </div>
+              <div class="sub">Reusable editing sections, responsible plugin choices and performance checks tailored to
+                your website.</div>
+            </div>
+          </div>
+
+          <div class="showcase-text reveal">
+            <div class="section-badge">SERVICE 03: CONTENT & COMMERCE</div>
+            <h2>WordPress & WooCommerce Design and Development</h2>
+            <p>WordPress can support a manageable business website or a feature-rich online store when its theme,
+              plugins and hosting are chosen carefully. We focus on a clear editing experience, responsible plugin use
+              and a frontend shaped around your users.</p>
+            <p>Your WordPress scope can combine design, development, migration and optimization work:</p>
+            <div class="benefit-checklist">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Custom Blocks & Editable Sections</strong><span>Reusable
+                    Gutenberg or approved field-based sections that let your team update approved content while
+                    preserving the design system.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Security & Maintenance Basics</strong><span>Updates, backups,
+                    access controls and relevant security settings planned around your hosting and operational
+                    needs.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>WooCommerce Functionality</strong><span>Product templates,
+                    payments, shipping, tax settings and order workflows configured and tested for your specific store
+                    requirements.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Headless CMS Options</strong><span>Where justified, WordPress
+                    can manage content while a separate frontend handles presentation; we explain the added cost and
+                    maintenance trade-offs first.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 4: CORE WEB VITALS & PERFORMANCE ENGINEERING
+       ============================================================ -->
+    <section class="section section-cream" id="performance-stack">
+      <div class="container">
+        <div class="two-col-showcase reverse">
+          <div class="showcase-media reveal">
+            <div class="showcase-img-frame">
+              <img src="assets/images/photo-1551288049-bebda4e38f71-1000.webp"
+                alt="Website performance analytics and Core Web Vitals review dashboard">
+            </div>
+            <div class="showcase-floating-card">
+              <div class="head"><i class="fas fa-gauge-simple-high text-royal"></i><span>Measured Performance
+                  Improvements</span></div>
+              <div class="sub">Benchmarks, prioritized fixes and retesting with targets agreed for your platform and
+                audience.</div>
+            </div>
+          </div>
+
+          <div class="showcase-text reveal">
+            <div class="section-badge">SERVICE 04: WEBSITE PERFORMANCE</div>
+            <h2>Core Web Vitals & Frontend Performance Optimization</h2>
+            <p>Page speed and visual stability affect how people experience your website. We measure the current site,
+              identify meaningful bottlenecks and prioritize changes that are practical for your platform, hosting and
+              third-party tools.</p>
+            <p>Performance targets are agreed after testing; no score can be guaranteed across every page, device and
+              network:</p>
+            <div class="benefit-checklist">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Largest Contentful Paint</strong><span>Review hero media,
+                    server response, fonts, render-blocking resources and image delivery to improve loading of important
+                    content.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Interaction to Next Paint</strong><span>Investigate long
+                    scripts, expensive event handlers and unnecessary client-side work that can delay visible responses
+                    to user actions.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Cumulative Layout Shift</strong><span>Reserve appropriate
+                    space for images, embeds and dynamic content so the page remains more stable as resources
+                    load.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Caching & Asset Delivery</strong><span>Use suitable
+                    compression, cache headers, CDN options and responsive image formats based on your hosting and
+                    application architecture.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 5: ENTERPRISE API INTEGRATIONS & MIDDLEWARE
+       ============================================================ -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col-showcase">
+          <div class="showcase-media reveal">
+            <div class="showcase-img-frame">
+              <img src="assets/images/photo-1518770660439-4636190af475-1000.webp"
+                alt="Cloud API integration and microservices server architecture connected to payment gateways">
+            </div>
+            <div class="showcase-floating-card">
+              <div class="head"><i class="fas fa-network-wired text-royal"></i><span>Documented Data Flows</span></div>
+              <div class="sub">Supported API connections planned with validation, error handling and monitoring
+                requirements.</div>
+            </div>
+          </div>
+
+          <div class="showcase-text reveal">
+            <div class="section-badge">SERVICE 05: BUSINESS INTEGRATIONS</div>
+            <h2>API Integrations & Custom Middleware</h2>
+            <p>When your store, CRM, payment provider, inventory system and communication tools do not share information
+              reliably, manual work and errors increase. We map the required data flow before choosing an integration
+              approach.</p>
+            <p>Integration scope depends on each provider’s API, permissions and technical limitations:</p>
+            <div class="benefit-checklist">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Payment & Order Workflows</strong><span>Connect supported
+                    payment events and order states with appropriate validation, error handling and reconciliation
+                    considerations.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>Logistics & Inventory Sync</strong><span>Plan supported
+                    product, stock, shipment and return data exchanges, including retries and monitoring for failed
+                    events.</span></div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check"></i></div>
+                <div class="benefit-item-content"><strong>CRM & Customer Communication</strong><span>Send approved
+                    customer and order events to compatible CRM, email or messaging platforms with consent and
+                    data-minimization in mind.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION: CODE QUALITY & QA ASSURANCE
+       ============================================================ -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">PRACTICAL QUALITY CHECKS</div>
+          <h2>Testing, Documentation & <span class="text-royal">Maintainable Development</span></h2>
+          <p class="section-subtitle">Quality checks are matched to the project’s size and risk. The agreed test plan
+            explains what will be reviewed before launch and what remains a shared operational responsibility.</p>
+        </div>
+        <div class="services-grid-3">
+          <div class="service-card-elite reveal">
+            <div class="service-card-icon"><i class="fas fa-vial-circle-check"></i></div>
+            <h3>Functional & Browser Testing</h3>
+            <p>Critical user journeys, forms, responsive layouts and relevant browser behavior are checked. Automated
+              unit or end-to-end tests can be included where they add lasting value.</p>
+          </div>
+          <div class="service-card-elite reveal">
+            <div class="service-card-icon"><i class="fas fa-file-shield"></i></div>
+            <h3>Readable, Documented Code</h3>
+            <p>Where suitable, TypeScript, reusable components and clear data contracts help reduce ambiguity. Setup
+              notes and important technical decisions are documented for handover.</p>
+          </div>
+          <div class="service-card-elite reveal">
+            <div class="service-card-icon"><i class="fas fa-code-commit"></i></div>
+            <h3>Controlled Review & Deployment</h3>
+            <p>Version control, staging reviews and appropriate linting or build checks support a more predictable
+              release. Rollback and deployment steps depend on the chosen hosting setup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       TECH STACK GRID
+       ============================================================ -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">TECHNOLOGY OPTIONS</div>
+          <h2>Tools Selected for <span class="text-royal">Your Project Requirements</span></h2>
+          <p class="section-subtitle">The stack is recommended after discovery, with maintainability, compatibility and
+            long-term cost considered alongside features.</p>
+        </div>
+
+        <div class="tech-stack-grid">
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-react"></i>
+            <span>React 18</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fas fa-bolt"></i>
+            <span>Next.js 14</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-node-js"></i>
+            <span>Node.js</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-js"></i>
+            <span>TypeScript</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-shopify"></i>
+            <span>Shopify Plus</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-wordpress"></i>
+            <span>WordPress ACF</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-python"></i>
+            <span>Python / Django</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fas fa-database"></i>
+            <span>PostgreSQL</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-aws"></i>
+            <span>AWS Cloud</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fab fa-docker"></i>
+            <span>Docker / CI/CD</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fas fa-wind"></i>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="tech-stack-card reveal">
+            <i class="fas fa-server"></i>
+            <span>Redis Cache</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       DEVELOPMENT PROCESS & SPRINT TIMELINE
+       ============================================================ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">AGILE DELIVERY METHODOLOGY</div>
+          <h2>Our 4-Stage <span class="text-royal">Web Development Process</span></h2>
+          <p class="section-subtitle">A transparent process with agreed deliverables, review points and
+            responsibilities. Exact sprint length depends on scope and feedback.</p>
+        </div>
+        <div class="process-steps-grid">
+          <div class="process-step-box reveal">
+            <div class="step-number-pill">01</div>
+            <h4>Architecture & Data Modeling</h4>
+            <p>We define relevant technical schemas, API contracts, user journeys and component structure before
+              production implementation.</p>
+          </div>
+          <div class="process-step-box reveal">
+            <div class="step-number-pill">02</div>
+            <h4>UI/UX Design</h4>
+            <p>Responsive design concepts and approved interaction patterns are prepared around your content, brand and
+              user needs.</p>
+          </div>
+          <div class="process-step-box reveal">
+            <div class="step-number-pill">03</div>
+            <h4>Development Sprints</h4>
+            <p>Frontend, backend and integrations are delivered in agreed stages with progress updates and staging
+              reviews.</p>
+          </div>
+          <div class="process-step-box reveal">
+            <div class="step-number-pill">04</div>
+            <h4>QA, Security & Performance Review</h4>
+            <p>Relevant user journeys, browsers, accessibility, security checks and performance metrics are reviewed
+              against the agreed test plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       DEVELOPMENT PACKAGES & SCOPES
+       ============================================================ -->
+    <section class="section section-cream" id="dev-packages">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">STARTING INVESTMENT OPTIONS</div>
+          <h2>Web Development Packages with <span class="text-royal">Clearly Defined Scope</span></h2>
+          <p class="section-subtitle">Use these packages as a starting point for discussion. Final features, third-party
+            costs, timelines and support terms are confirmed after requirements are reviewed.</p>
+        </div>
+        <div class="pricing-tiers-grid">
+          <div class="pricing-tier-card reveal">
+            <h4>Campaign Landing Page</h4>
+            <p style="font-size:0.88rem;color:var(--text-muted);">A focused page for a campaign, service or product
+              offer.</p>
+            <div class="pricing-rate-display">From ₹45,000 <span>/ project</span></div>
+            <ul class="tier-perks-list">
+              <li><i class="fas fa-check-circle"></i> Custom Landing Page Layout</li>
+              <li><i class="fas fa-check-circle"></i> Suitable Lightweight Technology</li>
+              <li><i class="fas fa-check-circle"></i> Performance Review & Optimization</li>
+              <li><i class="fas fa-check-circle"></i> Agreed Analytics & Event Setup</li>
+              <li><i class="fas fa-check-circle"></i> Responsive Device Testing</li>
+              <li><i class="fas fa-check-circle"></i> Timeline Confirmed After Content Review</li>
+            </ul>
+            <a href="#dev-consultation-bottom" class="btn btn-outline-royal">Discuss a Landing Page</a>
+          </div>
+          <div class="pricing-tier-card featured reveal">
+            <div class="featured-ribbon">Custom Scope</div>
+            <h4>Business Website / Web Application</h4>
+            <p style="font-size:0.88rem;color:var(--text-muted);">A tailored website or application planned around your
+              requirements.</p>
+            <div class="pricing-rate-display">From ₹1,25,000 <span>/ project</span></div>
+            <ul class="tier-perks-list">
+              <li><i class="fas fa-check-circle"></i> Agreed Custom Page Layouts</li>
+              <li><i class="fas fa-check-circle"></i> Suitable React, Next.js or CMS Stack</li>
+              <li><i class="fas fa-check-circle"></i> UI/UX Design Direction</li>
+              <li><i class="fas fa-check-circle"></i> Scoped Database & API Functionality</li>
+              <li><i class="fas fa-check-circle"></i> Technical SEO & Performance Checks</li>
+              <li><i class="fas fa-check-circle"></i> Post-Launch Support Terms in Proposal</li>
+            </ul>
+            <a href="#dev-consultation-bottom" class="btn btn-primary">Discuss a Custom Build</a>
+          </div>
+          <div class="pricing-tier-card reveal">
+            <h4>Shopify / E-Commerce Store</h4>
+            <p style="font-size:0.88rem;color:var(--text-muted);">A storefront shaped around your catalog and order
+              workflow.</p>
+            <div class="pricing-rate-display">From ₹1,95,000 <span>/ project</span></div>
+            <ul class="tier-perks-list">
+              <li><i class="fas fa-check-circle"></i> Custom Theme Sections</li>
+              <li><i class="fas fa-check-circle"></i> Approved Checkout & Upsell Features</li>
+              <li><i class="fas fa-check-circle"></i> Scoped Business System Integrations</li>
+              <li><i class="fas fa-check-circle"></i> Product Filtering & Bundle Options</li>
+              <li><i class="fas fa-check-circle"></i> Agreed Customer Journey Emails</li>
+              <li><i class="fas fa-check-circle"></i> Migration & Launch Plan with Testing</li>
+            </ul>
+            <a href="#dev-consultation-bottom" class="btn btn-royal">Discuss an Online Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINEERING DELIVERABLES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">WHAT GOOD HANDOVER LOOKS LIKE</div>
+          <h2>Deliverables That Help You <span class="text-royal">Use and Maintain Your Website</span></h2>
+          <p class="section-subtitle">These practical items can be included in your development scope. The final
+            handover and testing checklist is agreed before work begins.</p>
+        </div>
+        <div class="testimonials-grid-3">
+          <div class="testimonial-card-elite reveal">
+            <div class="quote-icon-decor"><i class="fas fa-diagram-project"></i></div>
+            <h3>Documented Build</h3>
+            <p class="testimonial-quote">A structured repository, agreed technical notes and a record of important
+              configuration decisions, so the implementation is easier to understand and maintain.</p>
+          </div>
+          <div class="testimonial-card-elite reveal">
+            <div class="quote-icon-decor"><i class="fas fa-list-check"></i></div>
+            <h3>Tested User Journeys</h3>
+            <p class="testimonial-quote">Relevant forms, navigation, responsive layouts and purchase or enquiry paths
+              checked against an agreed test plan before release.</p>
+          </div>
+          <div class="testimonial-card-elite reveal">
+            <div class="quote-icon-decor"><i class="fas fa-graduation-cap"></i></div>
+            <h3>Handover & Guidance</h3>
+            <p class="testimonial-quote">Agreed admin access, content-editing guidance and support documentation, with
+              third-party dependencies and future maintenance responsibilities made clear.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       WEB ENGINEERING FAQ ACCORDION
+       ============================================================ -->
+    <section class="section" id="code-faq">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-badge">ENGINEERING FAQS</div>
+          <h2>Frequently Asked Questions About <span class="text-royal">Web Development</span></h2>
+          <p class="section-subtitle">
+            Technical specifications, source code ownership, hosting deployment, and maintenance agreements.
+          </p>
+        </div>
+
+        <div class="faq-accordion-list">
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>Who owns the source code and project
+                files?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Repository access, design files, custom code and other deliverables are
+                listed in the proposal. Ownership and licence terms are agreed in writing, including any third-party
+                software that has its own licence.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>Can you guarantee a specific Google
+                PageSpeed score?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">No universal score can be guaranteed across every page, device, network and
+                third-party script. We benchmark the site, agree meaningful performance targets, implement prioritized
+                improvements and retest using appropriate lab and real-user data.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>Can our non-technical team update content
+                after launch?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Yes, when content management is included in the scope. WordPress blocks,
+                Shopify sections or a compatible headless CMS can provide editable areas. The exact editing workflow and
+                any training materials are agreed during planning.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>What support is available after
+                launch?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Bug-fix coverage, handover support and any ongoing maintenance are defined
+                in your proposal. Ongoing work can include updates, monitoring, backups and feature changes, depending
+                on the selected support scope.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>How do you approach migrations and
+                deployments?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">We plan backups, staging, data mapping, redirects, testing and rollback
+                steps around the selected platforms. Techniques such as phased or blue-green deployment can reduce risk
+                where supported, but no migration can honestly promise zero downtime or zero data loss in every
+                situation.</div>
+            </div>
+          </div>
+
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>Can you migrate an existing store to
+                Shopify?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Migration can be scoped after reviewing your current platform, catalog,
+                customer data and integrations. The plan covers field mapping, test imports, redirects and validation.
+                Data and ranking outcomes depend on source quality and implementation, so absolute preservation cannot
+                be guaranteed.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>What is the difference between headless
+                and standard Shopify?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Standard Shopify uses platform-hosted Liquid templates and is often simpler
+                to maintain. Headless separates the frontend and communicates with Shopify through APIs, offering
+                different design and engineering options but adding hosting, development and maintenance complexity.
+              </div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>How do you approach application
+                security?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Security measures are selected for the application and may include
+                validation, authentication, access controls, rate limiting, security headers, dependency review and
+                secret management. No website is immune to attack, so updates, monitoring and responsible access remain
+                important.</div>
+            </div>
+          </div>
+          <div class="faq-accordion-item"><button class="faq-header-btn"><span>Do you provide ongoing technical
+                support?</span><i class="fas fa-chevron-down"></i></button>
+            <div class="faq-content-drawer">
+              <div class="faq-content-body">Ongoing support can be included as a separate scope with defined hours,
+                response targets and responsibilities. Monitoring, updates, infrastructure management and new feature
+                work are listed explicitly rather than assumed to be unlimited.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       BOTTOM CONSULTATION FORM
+       ============================================================ -->
+    <section id="dev-consultation-bottom" class="form-section-wrapper">
+      <div class="container">
+        <div class="consultation-form-card">
+          <div class="form-header-box">
+            <div class="section-badge section-badge-gold"><i class="fas fa-laptop-code"></i> Project Scope</div>
+            <h2>Let’s Plan Your <span class="text-royal">Next Website or Web Application</span></h2>
+            <p>Share your technical requirements, preferred timeline and current challenges. We will review the
+              information and discuss a suitable architecture, scope and delivery approach with you.</p>
+          </div>
+
+          <form class="growth-lead-form">
+            <input type="text" name="bot_trap" style="display:none;" tabindex="-1" autocomplete="off">
+            <div class="form-fields-grid">
+              <div class="form-field-group">
+                <label><i class="fas fa-user text-royal"></i> Full Name *</label>
+                <input type="text" name="fullName" placeholder="e.g. Aditya Singhal" required>
+              </div>
+              <div class="form-field-group">
+                <label><i class="fas fa-envelope text-royal"></i> Work Email *</label>
+                <input type="email" name="email" placeholder="aditya@venture.com" required>
+              </div>
+              <div class="form-field-group full-width">
+                <label><i class="fab fa-whatsapp text-royal"></i> WhatsApp / Phone Number (With Country Code) *</label>
+                <div class="phone-input-split">
+                  <select name="countryCode" required>
+                    <option value="+91" selected>🇮🇳 India (+91)</option>
+                    <option value="+1">🇺🇸 USA (+1)</option>
+                    <option value="+44">🇬🇧 UK (+44)</option>
+                    <option value="+971">🇦🇪 UAE (+971)</option>
+                    <option value="+61">🇦🇺 Australia (+61)</option>
+                    <option value="+65">🇸🇬 Singapore (+65)</option>
+                    <option value="+1-CA">🇨🇦 Canada (+1)</option>
+                    <option value="+49">🇩🇪 Germany (+49)</option>
+                  </select>
+                  <input type="tel" name="phone" placeholder="98765 43210" required>
+                </div>
+              </div>
+              <div class="form-field-group full-width">
+                <label><i class="fas fa-layer-group text-royal"></i> Detail to Grow Your Business *</label>
+                <textarea name="details"
+                  placeholder="Tell us about the web development project you need: Preferred tech stack, existing website URL (if redesigning), specific functionality required (e.g. member portals, payment checkouts, custom calculators), target budget range, and timeline."
+                  required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <i class="fas fa-paper-plane"></i> Submit Project Scope
+            </button>
+
+            <div class="form-security-note">
+              <i class="fas fa-lock"></i> All fields are required. Submitting this form sends your enquiry directly to
+              our team. Do not include passwords or sensitive production data.
+            </div>
+          </form>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="site.js"></script>
+</body>
+
+</html>

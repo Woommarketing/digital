@@ -1,0 +1,14 @@
+# Dependencies (dev/test only)
+node_modules/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+.env
+.env.local
