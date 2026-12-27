@@ -70,7 +70,8 @@
       const inferredPage = path === '' || path === 'index.html' ? 'home'
         : path.startsWith('about') ? 'about'
           : path.startsWith('digital') ? 'digital'
-            : path.startsWith('code') ? 'code' : '';
+            : path.startsWith('code') ? 'code'
+              : path.startsWith('projects') ? 'projects' : '';
       const activePage = placeholder.dataset.page ?? inferredPage;
 
       $$('[data-nav]').forEach(link => {
@@ -522,7 +523,7 @@
     'privacy policy': ['Privacy Policy', 'We only use information you choose to submit to respond to your enquiry and plan requested services. Form submissions are processed through our Google Apps Script enquiry endpoint and delivered to our email inbox. This static website does not use advertising cookies or sell personal information. To request access or deletion of enquiry data, contact Woommarketing.digital@gmail.com.'],
     'terms of service': ['Terms of Service', 'Website content is provided for general information and does not constitute a guaranteed commercial outcome. Project scope, fees, timelines, ownership and responsibilities are agreed in a separate written contract before work begins.'],
     'security protocol': ['Security & Data', 'We minimise the information requested on this website and do not store form submissions in a site database. Project access, credentials and production data should only be shared through agreed secure channels under the applicable engagement terms.'],
-    'sitemap': ['Explore Woom Marketing', 'Home: index.html\nAbout: about.html\nDigital Marketing: digital.html\nWeb Development: code.html']
+    'sitemap': ['Explore Woom Marketing', 'Home: index.html\nAbout: about.html\nDigital Marketing: digital.html\nWeb Development: code.html\nProjects: projects.html']
   };
   document.addEventListener('click', event => {
     const link = event.target.closest('.footer-bottom-links a[href="#"]');
@@ -672,5 +673,45 @@
   video.addEventListener('ended', () => {
     video.currentTime = 0;
     video.play().catch(() => {});
+  });
+})();
+
+// Projects page interactive category filter & 1-click preview password copy
+(() => {
+  const filterBtns = document.querySelectorAll('.project-filter-btn[data-filter]');
+  const projectCards = document.querySelectorAll('.project-spotlight-card[data-category]');
+  if (filterBtns.length && projectCards.length) {
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        projectCards.forEach(card => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('is-hidden', !show);
+        });
+      });
+    });
+  }
+
+  document.querySelectorAll('.copy-pass-btn[data-copy-password]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const pwd = btn.dataset.copyPassword || '';
+      const original = btn.textContent;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(pwd);
+        }
+        btn.textContent = `Copied ${pwd}!`;
+        const targetUrl = btn.dataset.openUrl;
+        if (targetUrl) window.open(targetUrl, '_blank', 'noopener,noreferrer');
+      } catch {
+        btn.textContent = `Use ${pwd}`;
+      }
+      setTimeout(() => { btn.textContent = original; }, 2400);
+    });
   });
 })();
